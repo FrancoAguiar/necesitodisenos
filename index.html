@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Nos cerraron una cuenta, no una comunidad. Necesito Diseños volverá.">
+  <title>NECESITODISENOS® — VOLVEREMOS.</title>
+  <style>
+    :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #000; color: #fff; -webkit-font-smoothing: antialiased; }
+    .landing { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: clamp(32px, 6vh, 72px) clamp(24px, 6vw, 96px); text-align: center; }
+    .wordmark { margin: 0; font-size: clamp(23px, 2.9vw, 37px); font-weight: 900; letter-spacing: -.04em; line-height: 1; text-transform: lowercase; }
+    .wordmark sup { font-size: .36em; letter-spacing: 0; vertical-align: super; margin-left: .17em; }
+    .message { max-width: 510px; width: 100%; margin: auto 0; padding: clamp(64px, 12vh, 128px) 0; text-transform: uppercase; }
+    .story { margin: 0; font-size: clamp(10px, 1.825vw, 23.5px); font-weight: 400; line-height: 1.28; letter-spacing: -.025em; text-wrap: balance; }
+    .return { margin: clamp(36px, 6vh, 64px) 0 0; font-size: clamp(10px, 1.825vw, 23.5px); font-weight: 400; line-height: 1.2; letter-spacing: -.025em; }
+    .manifesto { display: block; margin-top: .45em; font-weight: 800; text-wrap: balance; }
+    .contact { color: #b5b5b5; text-decoration: none; font-size: clamp(11px, 1.1vw, 14px); letter-spacing: .045em; font-weight: 400; text-transform: uppercase; transition: color .2s ease; overflow-wrap: anywhere; }
+    .contact:hover, .contact:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: 5px; }
+    .reveal { opacity: 0; transform: translateY(12px); animation: reveal .95s cubic-bezier(.2,.75,.25,1) forwards; animation-delay: var(--delay, 0s); }
+    .line { display: block; }
+    @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 600px) { .landing { padding-inline: 24px; } .story, .return { letter-spacing: -.015em; } .message { padding-block: 64px; } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+  <main class="landing" aria-label="Necesito Diseños">
+    <header class="reveal" style="--delay: .1s">
+      <p class="wordmark" aria-label="Necesito Diseños">necesitodisenos<sup>®</sup></p>
+    </header>
+    <section class="message" aria-label="Nuestro mensaje">
+      <p class="story">
+        <span class="line reveal" style="--delay: .65s">Construimos una comunidad de 100.000 diseñadores y alcanzamos millones de visualizaciones.</span>
+        <span class="line reveal" style="--delay: 1.75s; margin-top: .95em">En abril de 2026, Instagram cerró nuestra cuenta sin explicación.</span>
+      </p>
+      <h1 class="return">
+        <span class="line reveal" style="--delay: 2.85s">Volveremos.</span>
+        <strong class="manifesto reveal" style="--delay: 3.6s">Nos cerraron una cuenta,<br> no una comunidad.</strong>
+      </h1>
+    </section>
+    <footer class="reveal" style="--delay: 4.4s">
+      <a class="contact" href="mailto:necesitodisenos@gmail.com">necesitodisenos@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
