@@ -1,0 +1,174 @@
+@font-face {
+  font-family: 'Coolvetica';
+  src: url('./assets/fonts/coolvetica-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --sequence-scroll-distance: 320vh;
+  --system-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 clamp(20px, 4vw, 64px);
+  padding: max(24px, env(safe-area-inset-top)) 0 22px;
+  mix-blend-mode: difference;
+}
+
+.site-header__brand {
+  color: inherit;
+  font-family: 'Coolvetica', Arial, sans-serif;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1;
+  text-decoration: none;
+}
+
+.site-header__brand:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 8px;
+}
+
+.sequence {
+  --image-opacity: 1;
+  --title-opacity: 0;
+  --title-offset: 28px;
+  /* One viewport for the hero plus the scroll runway for the full sequence. */
+  height: calc(100dvh + var(--sequence-scroll-distance));
+  background: #000;
+}
+
+.sequence__pinned {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #000;
+}
+
+.sequence__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: var(--image-opacity);
+  will-change: opacity;
+}
+
+.sequence__scroll-cue {
+  position: absolute;
+  bottom: max(32px, env(safe-area-inset-bottom));
+  left: calc(50% - 12px);
+  width: 24px;
+  height: 36px;
+  color: #f5f4f0;
+  opacity: .75;
+  pointer-events: none;
+  animation: scroll-cue-bounce 2s ease-in-out infinite;
+}
+.sequence__scroll-cue svg { display: block; width: 100%; height: 100%; stroke: currentColor; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes scroll-cue-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sequence__scroll-cue { animation: none; }
+}
+
+.sequence__outro {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 100px 5vw;
+  pointer-events: none;
+}
+
+.sequence__title {
+  margin: 0;
+  font-family: 'Coolvetica', Arial, sans-serif;
+  font-size: clamp(34px, 11.8vw, 200px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  opacity: var(--title-opacity);
+  transform: translate3d(0, var(--title-offset), 0);
+  will-change: opacity, transform;
+}
+
+@media (max-width: 767px), (pointer: coarse) {
+  :root {
+    --sequence-scroll-distance: 240vh;
+    --sequence-scroll-distance: 240svh;
+  }
+
+  .sequence {
+    height: calc(100vh + var(--sequence-scroll-distance));
+    height: calc(100lvh + var(--sequence-scroll-distance));
+  }
+
+  .sequence__pinned {
+    height: 100vh;
+    height: 100lvh;
+  }
+
+  .site-header {
+    mix-blend-mode: normal;
+    text-shadow: none;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sequence {
+    height: 100dvh;
+    --image-opacity: 0.25;
+    --title-opacity: 1;
+    --title-offset: 0px;
+  }
+
+  .sequence__pinned {
+    height: 100dvh;
+  }
+}
+
+/* Marca y descriptor de agencia. */
+.site-header__brand sup { display: inline-block; margin-left: .1em; font: 400 .35em/1 var(--system-sans); vertical-align: top; }
+.sequence__title--brand { max-width: 100%; font-size: clamp(30px, 10.7vw, 180px); line-height: 1; letter-spacing: -.025em; }
+.sequence__title--brand sup { display: inline-block; margin-left: .1em; font: 400 .27em/1 var(--system-sans); vertical-align: top; padding-top: .25em; }
+.sequence__descriptor { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 100px 20px; color: #f5f4f0; font: 300 clamp(12px, 1.4vw, 22px)/1.5 var(--system-sans); letter-spacing: .36em; text-align: center; opacity: 0; transform: translate3d(0, 12px, 0); will-change: opacity, transform; }
+
+@media (min-width: 768px) and (pointer: fine) {
+  .sequence__title--brand { font-size: clamp(21px, 5.6vw, 94.5px); }
+}
+@media (max-width: 767px) {
+  .site-header { gap: 12px; }
+  .site-header__brand { font-size: 23px; }
+  .sequence__descriptor { letter-spacing: .3em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sequence__descriptor { opacity: 1; transform: none; }
+}

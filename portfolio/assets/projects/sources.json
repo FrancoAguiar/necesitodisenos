@@ -1,0 +1,1338 @@
+[
+  {
+    "id": 219041311,
+    "slug": "highlabs",
+    "url": "https://www.behance.net/gallery/219041311/HighLabs-Brand-Identity",
+    "published": "2025-02-11",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/highlabs/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/046c42219041311.Y3JvcCw1NzUzLDQ1MDAsMTI4LDA.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/highlabs/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/69f8b1219041311.67ab761cbd195.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/94849a219041311.67ab761cbda81.png",
+        "width": 1400,
+        "height": 681,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8a2fa3219041311.67ab761cbe0da.png",
+        "width": 1400,
+        "height": 681,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8c920e219041311.67ab761cbe6d7.png",
+        "width": 1400,
+        "height": 681,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6442b2219041311.67ab761cc0d31.png",
+        "width": 1400,
+        "height": 969,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f29e2d219041311.67ab761cbc99f.png",
+        "width": 1400,
+        "height": 76,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9e4fad219041311.67ab761caaaa4.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/901c07219041311.67ab761cbef83.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-09.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b1ccf1219041311.67ab761cab3e0.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-10.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0add70219041311.67ab761caba63.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-11.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1b356b219041311.67ab761cbb38b.png",
+        "width": 1400,
+        "height": 76,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-12.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/7ed841219041311.67ab761cbf9ea.png",
+        "width": 1400,
+        "height": 620,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-13.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/359cd7219041311.67ab761cbbc83.png",
+        "width": 1400,
+        "height": 76,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/highlabs/image-14.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/cf6ed1219041311.67ab761cc04d6.png",
+        "width": 1400,
+        "height": 990,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/highlabs/image-15.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/aef082219041311.67ab761cbc36c.png",
+        "width": 1400,
+        "height": 102,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      }
+    ],
+    "derivatives": [],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "highlabs",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  },
+  {
+    "id": 219040225,
+    "slug": "otlkm",
+    "url": "https://www.behance.net/gallery/219040225/otlkm-BrandBook",
+    "published": "2025-02-11",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/otlkm/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/ccb401219040225.Y3JvcCwzNTM1LDI3NjUsMTkyLDIyNw.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/otlkm/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0905a1219040225.67ab73257daff.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3487ed219040225.67ab73257813e.png",
+        "width": 1400,
+        "height": 681,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c2b330219040225.67ab732579141.png",
+        "width": 1400,
+        "height": 681,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4ddd32219040225.67ab732579ed2.png",
+        "width": 1400,
+        "height": 969,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6e8ca1219040225.67ab73257886f.png",
+        "width": 1400,
+        "height": 323,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3f9c43219040225.67ab732577429.png",
+        "width": 1400,
+        "height": 76,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/61d1e8219040225.67ab7325795a1.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/56ec3b219040225.67ab73257a354.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-09.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/70e02b219040225.67ab73257a7d8.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-10.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/73dadb219040225.67ab73257c58b.png",
+        "width": 1400,
+        "height": 338,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-11.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/95f83e219040225.67ab732577c96.png",
+        "width": 1400,
+        "height": 76,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-12.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1b8ab0219040225.67ab73257b406.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-13.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/49a93a219040225.67ab732578cd2.png",
+        "width": 1400,
+        "height": 76,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/otlkm/image-14.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d4533c219040225.67ab73257bc55.png",
+        "width": 1400,
+        "height": 876,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/otlkm/image-15.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/46961e219040225.67ab73257e386.png",
+        "width": 1400,
+        "height": 1041,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/otlkm/image-16.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0d9a3f219040225.67ab73257cbf6.png",
+        "width": 1400,
+        "height": 456,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/otlkm/image-17.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ba9a5a219040225.67ab73257ac8b.png",
+        "width": 1400,
+        "height": 684,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/otlkm/image-18.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/73dc01219040225.67ab73257d458.png",
+        "width": 1400,
+        "height": 541,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/otlkm/image-19.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f597b3219040225.67ab732579a09.png",
+        "width": 1400,
+        "height": 102,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      }
+    ],
+    "derivatives": [],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "otlkm",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  },
+  {
+    "id": 210223811,
+    "slug": "miniaturas-agus-nievas",
+    "url": "https://www.behance.net/gallery/210223811/Miniaturas-Youtube-Agus-Nievas",
+    "published": "2024-10-15",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/a13602210223811.Y3JvcCwyODY1LDIyNDEsMzYxLDExNTY.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1197c8210223811.670dbd490a672.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "width": 1400,
+        "height": 917,
+        "rendering": "native",
+        "replacedBy": [
+          "thumbnails"
+        ]
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/46283b210223811.670dbd490ab5f.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/594666210223811.670dbd49099cb.png",
+        "width": 1400,
+        "height": 1263,
+        "rendering": "native",
+        "replacedBy": [
+          "thumbnails"
+        ]
+      }
+    ],
+    "derivatives": [
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 466,
+          "height": 262
+        },
+        "width": 466,
+        "height": 262
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 466,
+          "top": 0,
+          "width": 468,
+          "height": 262
+        },
+        "width": 468,
+        "height": 262
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 934,
+          "top": 0,
+          "width": 466,
+          "height": 262
+        },
+        "width": 466,
+        "height": 262
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 0,
+          "top": 262,
+          "width": 466,
+          "height": 262
+        },
+        "width": 466,
+        "height": 262
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 466,
+          "top": 262,
+          "width": 468,
+          "height": 262
+        },
+        "width": 468,
+        "height": 262
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 934,
+          "top": 262,
+          "width": 466,
+          "height": 262
+        },
+        "width": 466,
+        "height": 262
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 0,
+          "top": 524,
+          "width": 700,
+          "height": 393
+        },
+        "width": 700,
+        "height": 393
+      },
+      {
+        "local": "./assets/projects/miniaturas-agus-nievas/thumb-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/831a22210223811.670dbd4909ee3.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 700,
+          "top": 524,
+          "width": 700,
+          "height": 393
+        },
+        "width": 700,
+        "height": 393
+      }
+    ]
+  },
+  {
+    "id": 206803123,
+    "slug": "fluence",
+    "url": "https://www.behance.net/gallery/206803123/FLUENCE-Brand-Identity",
+    "published": "2024-08-30",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/fluence/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/fff601206803123.Y3JvcCw5ODksNzc0LDEyNywyNA.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/fluence/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/dfd681206803123.66d258baefa5d.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/fluence/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ff453f206803123.66d258baeff32.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/fluence/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/abc176206803123.66d258baf11b8.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/fluence/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b72012206803123.66d258baf0d2f.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/fluence/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2dca9b206803123.66d258baf0847.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/fluence/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e3cb6a206803123.66d258baf163d.png",
+        "width": 1400,
+        "height": 992,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/fluence/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/7f495c206803123.66d258baf1ded.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/fluence/image-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/68d37f206803123.66d258baf255c.png",
+        "width": 1400,
+        "height": 541,
+        "rendering": "image"
+      }
+    ],
+    "derivatives": [],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "fluence",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  },
+  {
+    "id": 201463105,
+    "slug": "massivity",
+    "url": "https://www.behance.net/gallery/201463105/MASSIVITY-Logotype",
+    "published": "2024-06-21",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/massivity/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/250ec7201463105.Y3JvcCw0MDkxLDMyMDAsNTU2LDA.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/massivity/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fa8509201463105.6674c1c76ff97.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "text",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/massivity/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/96919f201463105.6674c1c770cf4.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "text",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/massivity/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/110887201463105.6674c1c76df96.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "text",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/massivity/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e1e958201463105.6674c1c76e5cd.png",
+        "width": 1400,
+        "height": 655,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "text",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/massivity/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e7adff201463105.6674c1c76f21d.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "text",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/massivity/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/26b08a201463105.6674c1c76d0e7.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "text",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/massivity/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/be26f0201463105.6674c1c7706f7.png",
+        "width": 1400,
+        "height": 692,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/massivity/image-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0a5718201463105.6674c1c76f960.png",
+        "width": 1400,
+        "height": 654,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/massivity/image-09.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4243d1201463105.6674c1c76ca9a.png",
+        "width": 1400,
+        "height": 654,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/massivity/image-10.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1c9923201463105.6674c1c76ebd6.png",
+        "width": 1400,
+        "height": 616,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/massivity/image-11.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fa590a201463105.6674c1c76d835.png",
+        "width": 1400,
+        "height": 616,
+        "rendering": "image"
+      }
+    ],
+    "derivatives": [],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "massivity",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  },
+  {
+    "id": 195859403,
+    "slug": "dunes-project",
+    "url": "https://www.behance.net/gallery/195859403/DUNES-PROJECT-Brand-Identity",
+    "published": "2024-04-09",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/dunes-project/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/126195195859403.Y3JvcCwzMDc4LDI0MDgsMTgyLDA.jpg",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/057207195859403.661563bc8a960.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/290128195859403.661563bc8bb70.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2e234b195859403.661563bc8a602.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c1bacc195859403.661563bc89fd2.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e60bb8195859403.661563bc8af6e.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b0ddc3195859403.661563bc89b8f.png",
+        "width": 1400,
+        "height": 862,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography"
+        ]
+      },
+      {
+        "local": "./assets/projects/dunes-project/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fbb2c8195859403.661563bc8b570.png",
+        "width": 1400,
+        "height": 3270,
+        "rendering": "image"
+      }
+    ],
+    "derivatives": [],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "dunes-project",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  },
+  {
+    "id": 186723761,
+    "slug": "lo-de-pablo",
+    "url": "https://www.behance.net/gallery/186723761/LO-DE-PABLO-Brand-Identity",
+    "published": "2023-12-14",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/lo-de-pablo/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/75b677186723761.Y3JvcCw0NjAzLDM2MDEsNDc4LDA.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/df8e20186723761.657a5040d0514.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "pattern"
+        ]
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/42e732186723761.657a5040ce794.png",
+        "width": 1400,
+        "height": 464,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "pattern"
+        ]
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/92fc33186723761.657a5040d2fe6.png",
+        "width": 1400,
+        "height": 413,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1023c6186723761.657a5040d121f.png",
+        "width": 1400,
+        "height": 308,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "pattern"
+        ]
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2df3b4186723761.657a5040d797a.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "pattern"
+        ]
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fffeb6186723761.657a5040d3eb0.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ab6a13186723761.657a5040cf66b.png",
+        "width": 1400,
+        "height": 534,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fcb194186723761.657a5040d20b9.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-09.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c2ceb6186723761.657a5040d4d57.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "pattern"
+        ]
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-10.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6692cf186723761.657a5040d5c64.png",
+        "width": 1400,
+        "height": 782,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/lo-de-pablo/image-11.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b64d5d186723761.657a5040d6ad3.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "pattern"
+        ]
+      }
+    ],
+    "derivatives": [],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "lo-de-pablo",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  },
+  {
+    "id": 185824547,
+    "slug": "infinity",
+    "url": "https://www.behance.net/gallery/185824547/INFINITY-Landing-Page",
+    "published": "2023-12-01",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/infinity/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/f89b1d185824547.Y3JvcCw0Nzk0LDM3NTAsMTA2LDA.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/infinity/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f5a3db185824547.656a2d14a9056.jpg",
+        "width": 1400,
+        "height": 791,
+        "rendering": "native",
+        "replacedBy": [
+          "webDemo",
+          "palette"
+        ]
+      },
+      {
+        "local": "./assets/projects/infinity/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b0b9ea185824547.656a2d14a9fcb.jpg",
+        "width": 1400,
+        "height": 2359,
+        "rendering": "native",
+        "replacedBy": [
+          "webDemo",
+          "palette"
+        ]
+      }
+    ],
+    "derivatives": [
+      {
+        "local": "./assets/projects/infinity/connectivity-art.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f5a3db185824547.656a2d14a9056.jpg",
+        "sourceImage": "image-01.webp",
+        "crop": {
+          "left": 20,
+          "top": 175,
+          "width": 700,
+          "height": 540
+        },
+        "width": 700,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "id": 185894071,
+    "slug": "photography-portfolio",
+    "url": "https://www.behance.net/gallery/185894071/PHOTOGRAPHY-PORTFOLIO-Project",
+    "published": "2023-12-03",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/photography-portfolio/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/f93ddf185894071.Y3JvcCwzNjgyLDI4ODAsNzIwLDA.png",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6f1790185894071.656bc549726c7.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "photoStory"
+        ]
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b21746185894071.656bc5497434f.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "photoStory"
+        ]
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9e6d2f185894071.656bc54978376.png",
+        "width": 1400,
+        "height": 863,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1d58d2185894071.656bc54977712.png",
+        "width": 1400,
+        "height": 788,
+        "rendering": "native",
+        "replacedBy": [
+          "photoStory"
+        ]
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d365c4185894071.656bc54974f8e.png",
+        "width": 1400,
+        "height": 863,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2f2668185894071.656bc54976ad9.png",
+        "width": 1400,
+        "height": 863,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-07.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/abaa5a185894071.656bc54975b99.png",
+        "width": 1400,
+        "height": 863,
+        "rendering": "native",
+        "replacedBy": [
+          "photoStory"
+        ]
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/image-08.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/39b4ad185894071.656bc54973381.png",
+        "width": 1400,
+        "height": 863,
+        "rendering": "native",
+        "replacedBy": [
+          "photoStory"
+        ]
+      }
+    ],
+    "derivatives": [
+      {
+        "local": "./assets/projects/photography-portfolio/photo-sculpture.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b21746185894071.656bc5497434f.png",
+        "sourceImage": "image-02.webp",
+        "crop": {
+          "left": 60,
+          "top": 45,
+          "width": 440,
+          "height": 650
+        },
+        "width": 440,
+        "height": 650
+      },
+      {
+        "local": "./assets/projects/photography-portfolio/photo-splendor.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/abaa5a185894071.656bc54975b99.png",
+        "sourceImage": "image-07.webp",
+        "crop": {
+          "left": 830,
+          "top": 15,
+          "width": 535,
+          "height": 770
+        },
+        "width": 535,
+        "height": 770
+      }
+    ]
+  },
+  {
+    "id": 185157655,
+    "slug": "sushipoint",
+    "url": "https://www.behance.net/gallery/185157655/SushiPoint-UX-UI-Project",
+    "published": "2023-11-23",
+    "author": [
+      "Franco Aguiar"
+    ],
+    "images": [
+      {
+        "local": "./assets/projects/sushipoint/cover.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/a679ea185157655.Y3JvcCwzMDQyLDIzODAsMjQ4LDA.jpg",
+        "width": 808,
+        "height": 632,
+        "rendering": "image"
+      },
+      {
+        "local": "./assets/projects/sushipoint/image-01.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8373df185157655.655ec3fb82d80.jpg",
+        "width": 1400,
+        "height": 989,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography",
+          "appDemo"
+        ]
+      },
+      {
+        "local": "./assets/projects/sushipoint/image-02.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f2bb0f185157655.655ec3fb87959.jpg",
+        "width": 1400,
+        "height": 989,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography",
+          "appDemo"
+        ]
+      },
+      {
+        "local": "./assets/projects/sushipoint/image-03.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fee275185157655.655ec3fb83a95.jpg",
+        "width": 1400,
+        "height": 896,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography",
+          "appDemo"
+        ]
+      },
+      {
+        "local": "./assets/projects/sushipoint/image-04.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9006b3185157655.655ec3fb859a0.jpg",
+        "width": 1400,
+        "height": 989,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography",
+          "appDemo"
+        ]
+      },
+      {
+        "local": "./assets/projects/sushipoint/image-05.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f61439185157655.655ec3fb869c9.jpg",
+        "width": 1400,
+        "height": 1072,
+        "rendering": "native",
+        "replacedBy": [
+          "identity",
+          "palette",
+          "typography",
+          "appDemo"
+        ]
+      },
+      {
+        "local": "./assets/projects/sushipoint/image-06.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e49456185157655.655eca24c9596.jpg",
+        "width": 1400,
+        "height": 1050,
+        "rendering": "image"
+      }
+    ],
+    "derivatives": [
+      {
+        "local": "./assets/projects/sushipoint/roll-art.webp",
+        "original": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9006b3185157655.655ec3fb859a0.jpg",
+        "sourceImage": "image-04.webp",
+        "crop": {
+          "left": 880,
+          "top": 175,
+          "width": 490,
+          "height": 370
+        },
+        "width": 490,
+        "height": 370
+      }
+    ],
+    "vector": {
+      "file": "./case-marks.js",
+      "key": "sushipoint",
+      "description": "Trazado SVG monocromático de la marca original; sin imágenes incrustadas."
+    }
+  }
+]

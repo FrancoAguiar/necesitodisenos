@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="/portfolio/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#000000" />
+    <title>necesitodisenos — Agencia Creativa</title>
+    <meta name="description" content="necesitodisenos® — agencia creativa." />
+    <link rel="preload" href="./assets/fonts/coolvetica-regular.otf" as="font" type="font/otf" crossorigin />
+    <link rel="stylesheet" href="./styles.css?v=hero-scroll-cue-1" />
+    <link rel="stylesheet" href="./word-reel.css?v=reel-2" />
+    <link rel="stylesheet" href="./projects.css?v=card-arrow-1" />
+    <link rel="stylesheet" href="./case-native.css?v=continuity-1" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="#inicio" aria-label="necesitodisenos®, volver al inicio">necesitodisenos<sup>®</sup></a>
+    </header>
+    <main id="inicio">
+      <section class="sequence sequence--word-reel" data-image-sequence aria-label="Animación visual de necesitodisenos®">
+        <div class="sequence__pinned">
+          <canvas class="sequence__canvas" aria-hidden="true"></canvas>
+          <span class="sequence__scroll-cue" aria-hidden="true">
+            <svg viewBox="0 0 24 36" fill="none"><path d="M12 2v29M3 22l9 9 9-9"/></svg>
+          </span>
+          <div class="sequence__outro">
+            <h1 class="sequence__title sequence__title--brand">necesitodisenos<sup>®</sup></h1>
+            <p class="sequence__descriptor">
+              <span class="visually-hidden">Agencia creativa. Agencia de diseño gráfico. Agencia de diseño web.</span>
+              <span class="agency-line" aria-hidden="true"><span class="agency-line__fixed">AGENCIA</span><span class="word-reel" data-word-reel data-words='["CREATIVA","DE DISEÑO","WEB"]'>CREATIVA</span></span>
+            </p>
+          </div>
+        </div>
+        <div class="sequence__reel-runway" data-reel-runway aria-hidden="true"></div>
+      </section>
+
+      <section class="project-work" id="projects" aria-labelledby="projects-title">
+        <div class="project-work__heading">
+          <h2 class="agency-line" id="projects-title" tabindex="-1" data-scroll-write>
+            <span data-write-line>Proyectos en los que</span>
+            <span data-write-line>hemos trabajado</span>
+          </h2>
+        </div>
+        <div class="project-grid" data-project-grid></div>
+        <noscript><p>Para explorar los proyectos activá JavaScript. Contacto: <a href="mailto:necesitodisenos@gmail.com">necesitodisenos@gmail.com</a>.</p></noscript>
+      </section>
+    </main>
+    <dialog class="project-view" aria-labelledby="case-title" aria-describedby="case-crumb" tabindex="-1">
+      <div class="case-bar">
+        <a class="case-brand" href="#projects" data-case-close aria-label="Necesito Diseños, volver a los proyectos">necesitodisenos<sup>®</sup></a>
+        <span id="case-crumb" class="case-crumb"></span>
+        <button class="case-close" type="button" data-case-close>Cerrar <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="case-content" data-case-content></div>
+    </dialog>
+    <span class="project-cursor" aria-hidden="true" hidden></span>
+    <script src="./smooth-scroll.js?v=smooth-1" defer></script>
+    <script src="./word-reel.js?v=reel-2" defer></script>
+    <script src="./scroll-image-sequence.js?v=intro-click-1" defer></script>
+    <script src="./projects-data.js?v=home-logos-2" defer></script>
+    <script src="./case-marks.js?v=continuity-1" defer></script>
+    <script src="./case-blocks.js?v=continuity-1" defer></script>
+    <script src="./projects.js?v=card-arrow-1" defer></script>
+    <script src="./projects-heading.js?v=scroll-title-1" defer></script>
+  </body>
+</html>
